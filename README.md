@@ -69,8 +69,8 @@ The goal is to provide a **ready‑to‑run, self‑contained example** that can
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/AsutoshaNanda/huggingface-playground.git
-   cd huggingface-playground
+   git clone https://github.com/AsutoshaNanda/HuggingFace-Playground.git
+   cd HuggingFace-Playground
    ```
 
 2. **Create a Python Virtual Environment (recommended)**
